@@ -1,0 +1,50 @@
+:root{--bg:#f3f5f7;--karte:#fff;--text:#17212b;--leise:#52606d;--linie:#cfd6dd;--rot:#c4161c;--gruen:#0b6b3a;--blau:#0b4f8a;--gelb:#fff3cd;--gelbtext:#5c4300;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#10171e;--karte:#1b252f;--text:#f1f4f7;--leise:#aeb9c4;--linie:#3a4753;--rot:#d3262c;--gruen:#13824a;--blau:#2a6fae;--gelb:#40340f;--gelbtext:#ffe6a0}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.45 system-ui,Roboto,sans-serif;overflow-wrap:anywhere}
+header{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:4px;min-height:56px;padding:env(safe-area-inset-top) 16px 0;background:#17212b;color:#fff}
+header h1{font-size:21px;margin:0}
+#zurueck{display:grid;place-items:center;width:48px;height:48px;margin-left:-14px;color:#fff;font-size:38px;line-height:1;text-decoration:none}
+main{max-width:640px;margin:auto;padding:16px}
+h2{font-size:19px;margin:22px 0 10px}
+h2:empty{display:none}
+button,select,input,summary{font:inherit;color:inherit;min-height:48px}
+button,select,input{border:1px solid var(--linie);border-radius:10px;background:var(--karte);padding:8px 14px}
+button{font-weight:600;cursor:pointer}
+input,select{width:100%}
+label{display:block;margin:12px 0 4px}
+:focus-visible{outline:3px solid #4aa3ff;outline-offset:2px}
+#sos{display:block;padding:24px 20px;border-radius:14px;background:var(--rot);color:#fff;text-decoration:none;text-align:center}
+#sos strong{display:block;font-size:29px;line-height:1.2}
+#kacheln{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 16px}
+#kacheln a{display:grid;place-items:center;min-height:64px;padding:8px;border:1px solid var(--linie);border-radius:12px;background:var(--karte);color:inherit;font-weight:600;text-align:center;text-decoration:none}
+#ortbereich{padding:8px 14px;border-radius:12px;background:var(--karte);border:1px solid var(--linie)}
+#ortzeile,.reihe{display:flex;align-items:center;gap:10px}
+#ortzeile p{flex:1;margin:0}
+.reihe input{flex:1;min-width:0}
+summary{display:flex;align-items:center;color:var(--leise);cursor:pointer}
+summary::before{content:"▸";margin-right:8px}
+details[open]>summary::before{content:"▾"}
+#ortsuche[open]{padding-bottom:10px}
+#treffer button{display:block;width:100%;margin-top:8px;text-align:left;font-weight:400}
+#meldung{margin:12px 0 0;padding:12px 14px;border-radius:10px;background:var(--gelb);color:var(--gelbtext)}
+article{margin-bottom:12px;padding:14px;border:1px solid var(--linie);border-radius:14px;background:var(--karte)}
+article h3{margin:0;font-size:18px;line-height:1.3}
+article p{margin:4px 0;white-space:pre-line}
+.zeile{color:var(--leise)}
+.status{font-weight:600}
+.status.ja{color:var(--gruen)}
+@media(prefers-color-scheme:dark){.status.ja{color:#5fd598}}
+.knoepfe{display:grid;grid-template-columns:3fr 2fr;gap:10px;margin-top:12px}
+.knoepfe a,.knoepfe span{display:grid;place-items:center;min-height:56px;padding:6px 10px;border-radius:10px;font-weight:700;text-align:center;text-decoration:none;color:#fff}
+article .knoepfe small{font-size:16px;white-space:nowrap}
+.anruf{background:var(--gruen)}
+.route{background:var(--blau)}
+.knoepfe span{background:none;border:1px dashed var(--linie);color:var(--leise);font-weight:400}
+.klein,footer{font-size:14px;color:var(--leise)}
+article a:not(.knoepfe a),footer a{color:inherit}
+#mehr,#eigenform button{width:100%;margin-top:12px}
+#efehler{color:var(--rot);margin:8px 0 0}
+#efehler:empty{display:none}
+footer{max-width:640px;margin:auto;padding:0 16px calc(24px + env(safe-area-inset-bottom))}

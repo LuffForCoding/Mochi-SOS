@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://overpass.private.coffee https://ovp.dresel.systems https://nominatim.openstreetmap.org; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>Mochi SOS</title>
+<meta name="description" content="Tierärztliche Notfallkontakte in der Nähe">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17212b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a id="zurueck" href="#" aria-label="Zurück zur Startseite" hidden>‹</a>
+  <h1 id="titel">Mochi SOS</h1>
+</header>
+<main>
+  <section id="start">
+    <a id="sos" href="#notfall"><strong>Akuter Notfall</strong><span>Notdienste sofort anzeigen</span></a>
+    <nav id="kacheln" aria-label="Kategorien">
+      <a href="#kliniken">Tierkliniken</a>
+      <a href="#aerzte">Tierärzte</a>
+      <a href="#notrufe">Tiernotrufe</a>
+      <a href="#eigene">Eigene Kontakte</a>
+    </nav>
+  </section>
+
+  <section id="ortbereich" aria-label="Standort">
+    <div id="ortzeile">
+      <p id="ort" role="status">Standort wird ermittelt …</p>
+      <button id="orten" type="button">Orten</button>
+    </div>
+    <details id="ortsuche">
+      <summary>Anderer Ort oder Umkreis</summary>
+      <form id="suchform">
+        <label for="suchtext">Ort, Adresse oder Postleitzahl</label>
+        <div class="reihe"><input id="suchtext" type="search" autocomplete="off" enterkeyhint="search" required><button>Suchen</button></div>
+      </form>
+      <div id="treffer"></div>
+      <label for="radius">Umkreis (Luftlinie)</label>
+      <select id="radius"><option value="10">10 km</option><option value="25">25 km</option><option value="50">50 km</option><option value="100">100 km</option></select>
+    </details>
+  </section>
+
+  <p id="meldung" role="status" hidden></p>
+  <h2 id="listentitel"></h2>
+  <div id="liste"></div>
+  <button id="mehr" type="button" hidden>Weitere anzeigen</button>
+
+  <section id="eigenbereich" hidden>
+    <form id="eigenform">
+      <h2>Kontakt hinzufügen</h2>
+      <label for="ename">Name</label><input id="ename" required maxlength="80" autocomplete="off">
+      <label for="etel">Telefonnummer</label><input id="etel" type="tel" required maxlength="40" autocomplete="off">
+      <label for="eadr">Adresse (optional)</label><input id="eadr" maxlength="160" autocomplete="off">
+      <p id="efehler" role="alert"></p>
+      <button>Speichern</button>
+      <p class="klein">Eigene Kontakte bleiben nur auf diesem Handy und werden nicht übertragen. Wer die Browserdaten löscht, löscht auch sie.</p>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>Vor der Fahrt anrufen und fragen, ob Mochi aufgenommen werden kann. Die App ersetzt keinen tierärztlichen Rat.</p>
+  <p>Tierarztdaten: © <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap-Mitwirkende</a> (ODbL). Für die Suche wird der Standort auf etwa 1 km gerundet an den OpenStreetMap-Suchdienst gesendet.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

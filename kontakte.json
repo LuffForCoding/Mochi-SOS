@@ -1,0 +1,63 @@
+{
+  "hinweis": "Von Hand geprüfte Notfallkontakte. Nur aufnehmen, was eine benannte Quelle belegt; 'geprueftAm' bei jeder Prüfung anpassen.",
+  "kontakte": [
+    {
+      "id": "lmu", "name": "Kleintierklinik der LMU München", "kategorie": "klinik",
+      "adresse": "Veterinärstr. 13, 80539 München", "lat": 48.15024, "lon": 11.58589,
+      "notfallnummer": "089 21802650", "notdienst": { "art": "24h" },
+      "hinweise": "Bei Lebensgefahr sofort hinfahren. Sonst vorher anrufen.",
+      "website": "https://www.vetmed.lmu.de/kleintierklinik/",
+      "quelle": "https://www.tbv-oberbayern.de/notdienst/muenchen-und-landkreis-muenchen",
+      "quelleName": "Tierärztlicher Bezirksverband Oberbayern", "geprueftAm": "2026-12-31"
+    },
+    {
+      "id": "riem", "name": "Tierärztliche Klinik für Kleintiere Dres. Lutz, München-Riem", "kategorie": "klinik",
+      "adresse": "Martin-Empl-Ring 3, 81829 München", "lat": 48.14008, "lon": 11.68122,
+      "notfallnummer": "089 908670", "notdienst": { "art": "24h" },
+      "website": "https://www.kleintierklinik-lutz.vet/",
+      "quelle": "https://www.tbv-oberbayern.de/notdienst/muenchen-und-landkreis-muenchen",
+      "quelleName": "Tierärztlicher Bezirksverband Oberbayern", "geprueftAm": "2026-12-31"
+    },
+    {
+      "id": "haar", "name": "AniCura Tierklinik Haar", "kategorie": "klinik",
+      "adresse": "Keferloher Str. 25, 85540 Haar", "lat": 48.1122, "lon": 11.71566,
+      "notfallnummer": "089 46148510", "notdienst": { "art": "24h" },
+      "website": "https://www.anicura.de/standorte/tierklinik-haar/",
+      "quelle": "https://www.tbv-oberbayern.de/notdienst/muenchen-und-landkreis-muenchen",
+      "quelleName": "Tierärztlicher Bezirksverband Oberbayern", "geprueftAm": "2026-12-31"
+    },
+    {
+      "id": "oberhaching", "name": "Tierklinik Oberhaching", "kategorie": "klinik",
+      "adresse": "Bajuwarenring 10, 82041 Oberhaching", "lat": 48.0322, "lon": 11.5818,
+      "notfallnummer": "089 63893020", "notdienst": { "art": "24h" },
+      "quelle": "https://www.tbv-oberbayern.de/notdienst/muenchen-und-landkreis-muenchen",
+      "quelleName": "Tierärztlicher Bezirksverband Oberbayern", "geprueftAm": "2026-12-31"
+    },
+    {
+      "id": "ismaning", "name": "Tierklinik Ismaning", "kategorie": "klinik",
+      "adresse": "Oskar-Messter-Str. 6, 85737 Ismaning", "lat": 48.23112, "lon": 11.67965,
+      "notfallnummer": "089 54045640", "notdienst": { "art": "24h" },
+      "website": "https://tierklinik-ismaning.de/",
+      "quelle": "https://www.tbv-oberbayern.de/notdienst/muenchen-und-landkreis-muenchen",
+      "quelleName": "Tierärztlicher Bezirksverband Oberbayern", "geprueftAm": "2026-12-31"
+    },
+    {
+      "id": "germering", "name": "Kleintierzentrum Germering", "kategorie": "klinik",
+      "adresse": "Industriestr. 6, 82110 Germering", "lat": 48.13103, "lon": 11.37384,
+      "notfallnummer": "089 84102222", "notdienst": { "art": "zeiten", "von": "08:00", "bis": "22:00" },
+      "website": "https://kleintierzentrum-germering.de/",
+      "quelle": "https://www.tbv-oberbayern.de/notdienst/muenchen-und-landkreis-muenchen",
+      "quelleName": "Tierärztlicher Bezirksverband Oberbayern", "geprueftAm": "2026-12-31"
+    },
+    {
+      "id": "tierrettung-muenchen", "name": "aktion tier – Tierrettung München e.V.", "kategorie": "rettung",
+      "einsatzgebiet": { "name": "Stadtgebiet München", "lat": 48.1374, "lon": 11.5755, "radiusKm": 14 },
+      "notfallnummer": "01805 843773", "notdienst": { "art": "zeiten", "von": "07:00", "bis": "01:00" },
+      "beschreibung": "Mobiler Tiernotarzt, kommt zum Tier.",
+      "hinweise": "Kostenpflichtige Nummer: bis 0,42 €/Min. aus dem Mobilfunknetz.",
+      "website": "https://www.tierrettungmuenchen.de/",
+      "quelle": "https://www.tierrettungmuenchen.de/kontakt/notfall",
+      "quelleName": "Tierrettung München e.V.", "geprueftAm": "2026-12-31"
+    }
+  ]
+}
